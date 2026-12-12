@@ -12,3 +12,6 @@ as part of my web development lab assignment.
 ## Student Details
 - Name: Kyaleena Rai
 - Roll Number: 28
+
+- ## Project Status
+This website has been successfully published using GitHub Pages.

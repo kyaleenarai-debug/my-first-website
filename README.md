@@ -15,3 +15,5 @@ as part of my web development lab assignment.
 
 - ## Project Status
 This website has been successfully published using GitHub Pages.
+
+This project was created as part of my web development lab assignment.
